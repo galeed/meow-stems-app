@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Meow Stems">
+  <rect width="32" height="32" rx="7" fill="#110E0C"/>
+  <path fill="#F4ECDF" d="M6.4 15.2 11 4.2 14.8 13.6Q16 15 17.2 13.6L21 4.2 25.6 15.2Q27.6 16.6 27.4 18.4 27.2 22 16 22 4.8 22 4.6 18.4 4.4 16.6 6.4 15.2Z"/>
+  <rect x="6.2" y="23.5" width="5" height="5.1" rx="1.15" fill="#E8873A"/>
+  <rect x="13.5" y="21.6" width="5" height="7" rx="1.15" fill="#7DFFB2"/>
+  <rect x="20.8" y="22.8" width="5" height="5.8" rx="1.15" fill="#E8873A"/>
+</svg>
